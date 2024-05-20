@@ -73,7 +73,7 @@ In your local machine prepare for mount with credentials like this
 
 save with ´CTRL + O , CTRL + X´´
 
-## St3p 2
+## Step 2
 
 Mount 
 
@@ -86,4 +86,4 @@ Now your have mounted and you can see the samba shared files
 
 ## Step 3
 
-Update your FILM database with dryncs
+Update your FILM database with dryncs, and now you can copy the content of the shared resource to anywhere if you want.
