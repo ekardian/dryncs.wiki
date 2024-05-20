@@ -33,3 +33,57 @@ Execute in console cygwin on windows
     $ mount-mysambaresource
 
 Executing dryncs `./dryncs.scr` , when you choice the destination, just write `/` and navigate to `/mnt/your-point-mount`
+
+# Mounting a remote samba resource for fill the local database
+
+Scenario
+
+In the Samba server we have a dir that contain stuffs
+
+  /mnt/disk/REPO/REPO_FILM/
+
+And your want fill your database with the content of REPO_FILM
+
+and the shared resource in the remote samba server is `(smb.conf)`:
+
+    [REPODIRS]
+     comment = stuffs
+     path = /mnt/disk/REPO
+     browseable = no
+     writeable = no
+     valid users = ilovesamba
+     guest ok = no
+
+if your local mdialog_conf have:
+
+    fsourcepath2=/mnt/server-fsourcepath2/REPO_FILM
+
+You need mount the shared resource and mount in this location `/mnt/server-fsourcepath2` the dir `REPO_FILM` is part of the remote server
+
+## Step 1
+
+If you have a samba user in the remote called `ilovesamba` with some `password`\
+In your local machine prepare for mount with credentials like this
+
+    $ touch ~/.smbcredentials
+    $ chmod 600 ~/.smbcredentials  # this for security
+    $ nano ~/.smbcredentials
+    username=ilovesamba-user-in-the-remote-samba-server
+    password=your-password-in-the-remote-samba-server
+
+save with ´CTRL + O , CTRL + X´´
+
+## St3p 2
+
+Mount 
+
+    $ sudo mkdir /mnt/server-fsourcepath2
+    $ sudo mount.cifs --options credentials=~/.smbcredentials //remote-ip/REPODIRS /mnt/server-fsourcepath2
+
+Now your have mounted and you can see the samba shared files
+
+    /mnt/server-fsourcepath2/REPO_FILM/-ALL-THE-STUFFS-IN-THE-SAMBA-SERVER
+
+## Step 3
+
+Update your FILM database with dryncs
