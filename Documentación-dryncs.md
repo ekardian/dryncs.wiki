@@ -42,7 +42,7 @@ Execute in cygwin console on windows
 
 Executing dryncs `./dryncs` , when you choice the destination, just write `/` and navigate to `/mnt/your-point-mount`
 
-# Mounting a remote samba resource for fill the local database from Linux to Linux
+# Mounting a remote samba resource for fill the local database from remote Linux to your local Linux
 
 Scenario
 
