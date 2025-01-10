@@ -26,11 +26,13 @@ Close Cygwin console
 
 ## Step 2
 
-On windows, open your explorer file and write in the direction bar
+We need open the shared resource via explorer windows first, open your explorer file and write in the direction bar
 
     \\ip-server\shared-resource
 
-Press Enter and enter your name login and password
+Press Enter and enter your name login and password.
+
+You can do this adding via location network too, Open your windows explorer file, Rigth clic and **add new network location**
 
 ## Step 3
 
