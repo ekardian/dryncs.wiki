@@ -10,6 +10,12 @@ If your samba config is this:
         guest user = no
         valid user = your-login-samba-user
 
+If your user in the server is not in the group of samba, login to your server open a terminal and execute
+
+    $ sudo smbpasswd -a your-user
+
+Now your user was included into the samba group and samba services, remember you dont need use the same password like your user login, if you want the change your samba password, just execute again the above command.
+
 ## Step 1
 
 Create a function in the last line in your .bashrc or .bash_aliases
@@ -30,11 +36,7 @@ We need open the shared resource via explorer windows first, open your Windows e
 
     \\ip-server\shared-resource
 
-Press Enter and enter your name login and password. If your user is not in the group of samba, login to your server open a terminal and execute
-
-    $ sudo smbpasswd -a your-user
-
-Try again open the shared resource from your Windows explorer file.
+Press Enter and login with your samba username and password. 
 
 You can do this adding via location network too, Open your windows explorer file, Rigth clic and **add new network location**
 
