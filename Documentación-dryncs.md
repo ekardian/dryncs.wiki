@@ -2,7 +2,7 @@
 
 If your samba config is this:
 
-    [resource-shared]
+    [shared-resource]
         comment = my shared files
         path = /mnt/your-point-mount
         writeable = yes
@@ -38,7 +38,7 @@ Execute in cygwin console on windows
 
     $ mount-mysambaresource
 
-Executing dryncs `./dryncs.scr` , when you choice the destination, just write `/` and navigate to `/mnt/your-point-mount`
+Executing dryncs `./dryncs` , when you choice the destination, just write `/` and navigate to `/mnt/your-point-mount`
 
 # Mounting a remote samba resource for fill the local database
 
