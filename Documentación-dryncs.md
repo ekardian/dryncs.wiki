@@ -64,7 +64,9 @@ if your local mdialog_conf have:
 
     fsourcepath2=/mnt/server-fsourcepath2/REPO_FILM
 
-You need mount the shared resource and mount in this location `/mnt/server-fsourcepath2` the dir `REPO_FILM` is part of the remote server
+You need mount the shared resource and mount in this location `/mnt/server-fsourcepath2` the dir `REPO_FILM` is part of the remote server.
+
+So the remote path `/mnt/disk/REPO` is the shared resource mounted in the local point `/mnt/server-fsourcepath2` and the dir `REPO_FILM` is part of the physical directory in the remote server.
 
 ## Step 1
 
