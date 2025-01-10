@@ -3,12 +3,12 @@
 If your samba config is this:
 
     [resource-shared]
-        comment = my shared file
+        comment = my shared files
         path = /mnt/your-point-mount
         writeable = yes
         browseable = no
         guest user = no
-        valid user = your-login-name
+        valid user = your-login-samba-user
 
 ## Step 1
 
