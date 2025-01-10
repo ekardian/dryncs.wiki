@@ -90,7 +90,7 @@ In your local machine prepare for mount with credentials like this
     $ chmod 600 ~/.smbcredentials  # this for security
     $ nano ~/.smbcredentials
     username=ilovesamba-user-in-the-remote-samba-server
-    password=your-password-in-the-remote-samba-server
+    password=your-samba-password-in-the-remote-samba-server
 
 save with ´CTRL + O , CTRL + X´´
 
