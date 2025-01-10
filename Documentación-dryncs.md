@@ -18,6 +18,12 @@ Create a function in the last line in your .bashrc or .bash_aliases
      mount -f //ip-server/shared-resource /mnt/your-point-mount
     }
 
+Save, and execute the source command
+
+    $ source ~/.bashrc
+
+Close Cygwin console
+
 ## Step 2
 
 On windows, open your explorer file and write in the direction bar
@@ -28,7 +34,7 @@ Press Enter and enter your name login and password
 
 ## Step 3
 
-Execute in console cygwin on windows
+Execute in cygwin console on windows
 
     $ mount-mysambaresource
 
