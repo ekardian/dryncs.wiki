@@ -68,6 +68,11 @@ and the shared resource in the remote samba server is `(smb.conf)`:
      valid users = ilovesamba
      guest ok = no
 
+Restart Samba service daemon
+
+    $ sudo systemctl restart smbd
+    $ sudo systemctl restart nmbd
+
 if your local mdialog_conf have:
 
     fsourcepath2=/mnt/server-fsourcepath2/REPO_FILM
