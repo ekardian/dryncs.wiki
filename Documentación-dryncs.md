@@ -26,11 +26,15 @@ Close Cygwin console
 
 ## Step 2
 
-We need open the shared resource via explorer windows first, open your explorer file and write in the direction bar
+We need open the shared resource via explorer windows first, open your Windows explorer file and write in the direction bar
 
     \\ip-server\shared-resource
 
-Press Enter and enter your name login and password.
+Press Enter and enter your name login and password. If your user is not in the group of samba, login to your server open a terminal and execute
+
+    $ sudo smbpasswd -a your-user
+
+Try again open the shared resource from your Windows explorer file.
 
 You can do this adding via location network too, Open your windows explorer file, Rigth clic and **add new network location**
 
