@@ -18,7 +18,7 @@ Now your user was included into the samba group and samba services, remember you
 
 ## Step 1
 
-Create a function in the last line in your .bashrc or .bash_aliases
+Create a function in the last line in your `.bashrc` or `.bash_aliases`
 
     function mount-mysambarecource { 
      mount -f //ip-server/shared-resource /mnt/your-point-mount
@@ -42,7 +42,7 @@ You can do this adding via location network too, Open your windows explorer file
 
 ## Step 3
 
-Execute in cygwin console on windows
+Execute in cygwin console in windows the function writed in the `.bashrc` called `mount-mysambaresource`
 
     $ mount-mysambaresource
 
