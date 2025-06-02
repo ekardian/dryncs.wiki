@@ -20,7 +20,7 @@ Now your user was included into the samba group and samba services, remember you
 
 Create a function in the last line in your `.bashrc` or `.bash_aliases`
 
-    function mount-mysambarecource { 
+    function mount-mysambarecource () { 
      mount -f //ip-server/shared-resource /mnt/your-point-mount
     }
 
