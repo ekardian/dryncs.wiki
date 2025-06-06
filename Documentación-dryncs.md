@@ -108,3 +108,27 @@ Now your have mounted and you can see the samba shared files
 ## Step 3
 
 Update your FILM database with dryncs, and now you can copy the content of the shared resource to anywhere if you want.
+
+# Other example for automate the automount resources with crontab and fstab
+
+## Step 1
+
+Add this line to /etc/crontab for delay the service by 60 seconds for mount the samba shared resources from the network
+
+    @reboot root /usr/bin/bash -c 'sleep 60 && /usr/bin/mount -a'
+
+## Step 2
+
+Add this lines by example to the /etc/fstab, this lines are mounting to the shared resources when the sistem start
+
+
+    //192.168.x.x/RESOURCE    /mnt/MOUNT-POINT    cifs    uid=0,credentials=/home/user/.smbcredentials,iocharset=utf8,vers=3.0,noperm,nofail 0 0
+
+## Step 3
+
+    sudo systemctl daemon-reload
+
+## Step 4 
+    sudo systemctl mount -a
+
+Or restart the system
