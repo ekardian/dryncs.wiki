@@ -101,6 +101,10 @@ Mount
     $ sudo mkdir /mnt/server-fsourcepath2
     $ sudo mount.cifs --options credentials=~/.smbcredentials //remote-ip/REPODIRS /mnt/server-fsourcepath2
 
+If the samba server had an resource configuration with write perm and you want mount with write mode, then:
+
+    $ sudo mount.cifs --options iocharset=utf8,file_mode=0775,dir_mode=0775 //remote-ip/REPODIRS /mnt/server-fsourepath2
+
 Now your have mounted and you can see the samba shared files
 
     /mnt/server-fsourcepath2/REPO_FILM/-ALL-THE-STUFFS-IN-THE-SAMBA-SERVER
